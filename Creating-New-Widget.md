@@ -1,0 +1,1 @@
+The standard way to create freelog widget is to use widget script grunt task
