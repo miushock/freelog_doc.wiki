@@ -1,3 +1,2 @@
 [Intro](https://github.com/miushock/freelog_doc/wiki)
-
-[Creating Widget](http://)
+[Creating Widget](https://github.com/miushock/freelog_doc/wiki/Creating-New-Widget)
