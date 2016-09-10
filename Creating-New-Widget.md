@@ -1,1 +1,1 @@
-The standard way to create freelog widget is to use grunt-init scaffolding tool, with freelog-widget template
+The standard way to create freelog widget is to use grunt-init scaffolding tool, with freelog-widgets template
